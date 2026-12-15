@@ -11,7 +11,7 @@ from pathlib import Path
 
 import groq
 
-MODEL = "llama-3.3-70b-versatile"
+MODEL = "openai/gpt-oss-120b"
 PROMPT_VERSION = "v2"
 PROMPTS_DIR = Path(__file__).parent / "prompts"
 
