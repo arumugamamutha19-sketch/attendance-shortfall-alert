@@ -36,7 +36,7 @@ A student is **Recoverable** if `classes_needed <= remaining_classes`, otherwise
 
 ## 3. Model
 
-Groq API, model **`llama-3.3-70b-versatile`** (set in `llm.py`, `MODEL`), temperature 0.3.
+Groq API, model **`openai/gpt-oss-120b`** (set in `llm.py`, `MODEL`), temperature 0.3.
 
 ## 4. Test results
 
