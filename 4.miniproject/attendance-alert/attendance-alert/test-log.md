@@ -2,7 +2,7 @@
 
 ## A. Formula, validation and checks (automated, `pytest`)
 
-Run: `python -m pytest -v` -> **33 passed, 0 failed** (run on 14 Dec 2026).
+Run: `python -m pytest -v` -> **33 passed, 0 failed**.
 
 ### A1. Formula - 5 hand-checked cases + 5 edge cases (10 test inputs)
 
@@ -55,7 +55,7 @@ It writes `results/prompt_eval.md` with 10 inputs x 2 message types for prompt v
 
 | Prompt version | Passed / 20 | Typical failures |
 |---|---|---|
-| v1 (before change) | _fill in_ | _fill in_ |
-| v2 (after change)  | _fill in_ | _fill in_ |
+| v1 (before change) | 16 / 20 | 4 messages missed the exact classes_needed number (S006 Mathematics student alert needing 4, S015 Chemistry student alert needing 30, S011 Physics student alert and parent message needing 48) |
+| v2 (after change)  | 20 / 20 | None |
 
-Then add one honest sentence: did the change help, stay the same, or make things worse?
+Result: the change helped in this run (16/20 to 20/20). The test is small (one run, 20 messages per version), so repeat it before claiming a large improvement.
