@@ -5,13 +5,14 @@ draft is checked to make sure those exact numbers appear in it.
 """
 from __future__ import annotations
 
+import os
 import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
 import groq
 
-MODEL = "openai/gpt-oss-120b"
+MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")  # llama-3.3-70b-versatile was retired by Groq on 16 Aug 2026
 PROMPT_VERSION = "v2"
 PROMPTS_DIR = Path(__file__).parent / "prompts"
 
@@ -109,7 +110,7 @@ def call_groq(api_key: str, system: str, user: str, temperature: float = 0.3) ->
             model=MODEL,
             messages=[{"role": "system", "content": system}, {"role": "user", "content": user}],
             temperature=temperature,
-            max_tokens=1500,,
+            max_tokens=1500,  # gpt-oss is a reasoning model: leave room for its thinking
         )
     except groq.AuthenticationError:
         raise LLMError("Groq rejected the API key. Check GROQ_API_KEY.") from None
