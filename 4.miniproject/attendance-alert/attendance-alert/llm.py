@@ -109,7 +109,7 @@ def call_groq(api_key: str, system: str, user: str, temperature: float = 0.3) ->
             model=MODEL,
             messages=[{"role": "system", "content": system}, {"role": "user", "content": user}],
             temperature=temperature,
-            max_tokens=500,
+            max_tokens=1500,,
         )
     except groq.AuthenticationError:
         raise LLMError("Groq rejected the API key. Check GROQ_API_KEY.") from None
