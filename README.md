@@ -2,7 +2,7 @@
 
 | Project | Live Deployment | Model & Stack | Headline Results |
 | :--- | :--- | :--- | :--- |
-| **Attendance Shortfall Alert System (AI-46)** | **https://streamlit.app** | Python · Streamlit · `pandas` · Groq (`openai/gpt-oss-120b`) | **33 / 33** unit tests passed · **20 / 20 (100%)** exact-number accuracy |
+| **Attendance Shortfall Alert System (AI-46)** | **https://aru-4-miniprojectattendance-alertattendance-alertapp-jejo4l.streamlit.app/** | Python · Streamlit · `pandas` · Groq (`openai/gpt-oss-120b`) | **33 / 33** unit tests passed · **20 / 20 (100%)** exact-number accuracy |
 
 > A Streamlit web application for college class advisors. Upload an attendance CSV to instantly identify students below the **75%** attendance threshold, compute exact recovery classes in Python (`pandas`), and generate supportive **Student Alerts**, formal **Parent Messages**, and **HOD Section Summaries** via Groq.
 
@@ -148,7 +148,7 @@ In **`v2`**, an explicit verbatim-copy instruction block was added right after t
 
 | # | Category | Key Findings & Audit Details |
 | :--- | :--- | :--- |
-| **1** | **Overall Achievement** | Built and deployed the **Attendance Shortfall Alert System (AI-46)** live on Streamlit Cloud (**https://streamlit.app**) with **33 / 33 passing unit tests** and **100% (20 / 20) exact-number accuracy** on live Groq generation. |
+| **1** | **Overall Achievement** | Built and deployed the **Attendance Shortfall Alert System (AI-46)** live on Streamlit Cloud (**https://aru-4-miniprojectattendance-alertattendance-alertapp-jejo4l.streamlit.app/**) with **33 / 33 passing unit tests** and **100% (20 / 20) exact-number accuracy** on live Groq generation. |
 | **2** | **Core Architectural Strength** | Separating deterministic integer math (`logic.py` + `pandas`) from LLM text generation (`llm.py`) eliminated arithmetic hallucinations while preserving empathetic, advisor-ready wording. |
 | **3** | **Prompt Engineering Gain** | Adding an explicit character-for-character number-quoting block (`v1 → v2`) fixed all 4 missing-number failures (`80% → 100%`) without requiring fallback retries. |
 | **4** | **Honest Limitations** | The live LLM benchmark evaluated 20 messages in a single pass; real-world deployment across larger student cohorts should monitor API latency and rate limits while keeping the deterministic fallback template active. |
