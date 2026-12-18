@@ -2,7 +2,7 @@
 
 A Streamlit app for class advisors. Upload an attendance CSV and the app shows who is below 75%, how many classes each student needs to recover, whether recovery is still possible, and drafts a supportive student alert, a formal parent message and an HOD section summary with Groq.
 
-**Live app:** `https://aru-4-miniprojectattendance-alertattendance-alertapp-jejo4l.streamlit.app/`
+**Live app:** https://aru-4-miniprojectattendance-alertattendance-alertapp-jejo4l.streamlit.app/
 
 ## 1. Problem and dataset source
 
